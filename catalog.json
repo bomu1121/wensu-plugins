@@ -81,7 +81,7 @@
         "zip": "https://github.com/bomu1121/groupferry/releases/download/v0.1.0/groupferry.pane-0.1.0.zip",
         "sha256": "e306d47f7acfa86949ef9498255ef96074732fc741ad4811e0ac0a5cd0083ae2",
         "size": 3264714,
-        "publishedAt": "",
+        "publishedAt": "2026-12-09T06:53:33Z",
         "permissions": [
           "groupferry:read",
           "groupferry:write",
