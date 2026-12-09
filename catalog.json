@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-09T01:43:00.396Z",
+  "plugins": [
+    {
+      "id": "commonpages.workbench",
+      "name": "常用页",
+      "summary": "收藏常用网址，按分组和最近打开整理，并在宿主的单视图页边浏览器中打开。",
+      "description": "收藏常用网址，按分组和最近打开整理，并在宿主的单视图页边浏览器中打开。",
+      "author": "yebian",
+      "license": "MIT",
+      "repository": "https://github.com/bomu1121/commonpages",
+      "categories": [],
+      "keywords": [],
+      "latest": {
+        "version": "0.2.0",
+        "minAppVersion": "0.1.0",
+        "zip": "https://github.com/bomu1121/commonpages/releases/download/v0.2.0/commonpages.workbench-0.2.0.zip",
+        "sha256": "1b90f84fb6f3611e3f57c3c43227727e785bec64c88bbfb71d5ba36150cd4af0",
+        "size": 17000,
+        "publishedAt": "2026-12-09T01:38:42Z",
+        "permissions": [
+          "browser:open",
+          "storage:readwrite"
+        ],
+        "capabilities": [],
+        "changelog": "",
+        "screenshots": [],
+        "signature": {
+          "keyId": "wensu-plugins-2026",
+          "value": "VQoiv/eGB9lQkFyThRt0oQfkHOePhrOLdaijY6r+sdnsZj3Wv+0DL9prEYhzRnLf0VGykEnxksxO2FkFxBd+DQ=="
+        }
+      }
+    },
+    {
+      "id": "gitpane.workbench",
+      "name": "GitPane",
+      "summary": "多仓库源码管理面板：同时查看多个项目的改动、提交历史与分支图，支持获取、拉取、提交与暂存。",
+      "description": "多仓库源码管理面板：同时查看多个项目的改动、提交历史与分支图，支持获取、拉取、提交与暂存。",
+      "author": "yebian",
+      "license": "MIT",
+      "repository": "https://github.com/bomu1121/gitpane",
+      "categories": [],
+      "keywords": [],
+      "latest": {
+        "version": "0.2.0",
+        "minAppVersion": "0.1.0",
+        "zip": "https://github.com/bomu1121/gitpane/releases/download/v0.2.0/gitpane.workbench-0.2.0.zip",
+        "sha256": "390e589fd0b50136a853c02639b085c8075034f0b2ee618703aa2c001a8ebcc2",
+        "size": 1696869,
+        "publishedAt": "2026-12-08T11:07:58Z",
+        "permissions": [
+          "git:read",
+          "git:write"
+        ],
+        "capabilities": [
+          "git.read",
+          "git.write"
+        ],
+        "changelog": "",
+        "screenshots": [],
+        "signature": {
+          "keyId": "wensu-plugins-2026",
+          "value": "gGNDFzlTkaBv2cUVQH1gYErVwPtAGlaX3MlrHnsLa8FC7f2/DXoxtTiGw0yON8CpLh4ybqfqUPp9ZWs7HPBlCA=="
+        }
+      }
+    },
+    {
+      "id": "resourcepane.workbench",
+      "name": "ResourcePane",
+      "summary": "资源与插件影响监控：采样文溯进程树、记录每次插件命令和面板会话，量化 CPU、内存与 IO 成本。",
+      "description": "资源与插件影响监控：采样文溯进程树、记录每次插件命令和面板会话，量化 CPU、内存与 IO 成本。",
+      "author": "yebian",
+      "license": "MIT",
+      "repository": "https://github.com/bomu1121/resourcepane",
+      "categories": [],
+      "keywords": [],
+      "latest": {
+        "version": "0.2.0",
+        "minAppVersion": "0.1.0",
+        "zip": "https://github.com/bomu1121/resourcepane/releases/download/v0.2.0/resourcepane.workbench-0.2.0.zip",
+        "sha256": "9ab318fdfe42d8f3eafa8fa0f485be2d8c93a81c77e7d1b611b067dbff96259c",
+        "size": 21212,
+        "publishedAt": "2026-12-08T10:37:10Z",
+        "permissions": [
+          "resources:read",
+          "resources:write"
+        ],
+        "capabilities": [
+          "resource.read",
+          "resource.write"
+        ],
+        "changelog": "",
+        "screenshots": [],
+        "signature": {
+          "keyId": "wensu-plugins-2026",
+          "value": "0CleLWg8+nLSubiiJLHcL1j7crh3lVSisnCvf74+iSVF5F7wSq5V1W07uofKh0vWVHf9Z3n+Q/oY5IpjbSZMAw=="
+        }
+      }
+    },
+    {
+      "id": "weekpane.workbench",
+      "name": "WeekPane",
+      "summary": "把本地项目所有分支在指定时间窗内的 Git 提交整理成可核对的周报：先审查证据，再用文溯当前模型生成。",
+      "description": "把本地项目所有分支在指定时间窗内的 Git 提交整理成可核对的周报：先审查证据，再用文溯当前模型生成。",
+      "author": "yebian",
+      "license": "MIT",
+      "repository": "https://github.com/bomu1121/weekpane",
+      "categories": [],
+      "keywords": [],
+      "latest": {
+        "version": "0.2.1",
+        "minAppVersion": "0.1.0",
+        "zip": "https://github.com/bomu1121/weekpane/releases/download/v0.2.1/weekpane.workbench-0.2.1.zip",
+        "sha256": "1d547037956327da81fd1b35bfa2e7fb416d59b2bd678e485a168c3d91681f9c",
+        "size": 1632637,
+        "publishedAt": "2026-12-09T01:38:52Z",
+        "permissions": [
+          "git:read",
+          "ai:use"
+        ],
+        "capabilities": [
+          "week.read",
+          "week.ai"
+        ],
+        "changelog": "",
+        "screenshots": [],
+        "signature": {
+          "keyId": "wensu-plugins-2026",
+          "value": "56FLiZ6X9ACeQsuxhqYW0T27PFxs5luVGIeXOQswHiTCM/xFdiJFXmV0W1YZwceTm2gR1cnkrrkzZ9hsdLPyDg=="
+        }
+      }
+    }
+  ]
+}
