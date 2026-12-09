@@ -6,7 +6,7 @@
 https://cdn.jsdelivr.net/gh/bomu1121/wensu-plugins@main/catalog.json
 ```
 
-并校验同目录的 `catalog.json.sig`（Ed25519，keyId `wensu-plugins-2026`）。规范源：
+并校验同目录的 `catalog.json.sig`（Ed25519）。当前签名 keyId 为 `wensu-plugins-2027`；`wensu-plugins-2026` 继续被宿主信任，用于验证更早发布的 release。规范源：
 
 ```text
 https://raw.githubusercontent.com/bomu1121/wensu-plugins/main/catalog.json
@@ -31,6 +31,15 @@ https://raw.githubusercontent.com/bomu1121/wensu-plugins/main/catalog.json
    https://purge.jsdelivr.net/gh/bomu1121/wensu-plugins@main/catalog.json
    https://purge.jsdelivr.net/gh/bomu1121/wensu-plugins@main/catalog.json.sig
    ```
+
+## 密钥轮换（2026-12-09）
+
+`wensu-plugins-2026` 的私钥生成在另一台机器上，没有随仓库或索引迁移，导致索引无法刷新。宿主从 P455 起同时信任：
+
+- `wensu-plugins-2027`：当前签名密钥，索引和后续 release 用它签；
+- `wensu-plugins-2026`：历史密钥，只用于验证已经发布的 release。
+
+release 块（`version` / `zip` / `sha256` / `signature` / `size` / `publishedAt`）在轮换时保持逐字节不变，因此旧包不需要重签，也不会因为换索引密钥而失效。只允许改写展示字段（摘要、描述、分类、关键词、截图）。
 
 ## 签名载荷
 

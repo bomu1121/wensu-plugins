@@ -1,17 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T06:55:47.308Z",
+  "generatedAt": "2026-12-09T14:58:09.304Z",
   "plugins": [
     {
       "id": "commonpages.workbench",
       "name": "常用页",
-      "summary": "收藏常用网址，按分组和最近打开整理，并在宿主的单视图页边浏览器中打开。",
-      "description": "收藏常用网址，按分组和最近打开整理，并在宿主的单视图页边浏览器中打开。",
+      "summary": "收藏常用网址，用固定页栏和标签方式打开。",
+      "description": "常驻固定页栏放常用站点，固定页与普通网页都按标签打开，可同时存在多个；宿主为每个标签维护独立原生 WebView，切换时只显示当前标签。收藏保存在按插件隔离的本机存储里，不抓正文、不直接联网。",
       "author": "yebian",
       "license": "MIT",
       "repository": "https://github.com/bomu1121/commonpages",
-      "categories": [],
-      "keywords": [],
+      "categories": [
+        "效率",
+        "浏览"
+      ],
+      "keywords": [
+        "书签",
+        "网址",
+        "标签页",
+        "常用网站"
+      ],
       "latest": {
         "version": "0.2.0",
         "minAppVersion": "0.1.0",
@@ -35,13 +43,22 @@
     {
       "id": "gitpane.workbench",
       "name": "GitPane",
-      "summary": "多仓库源码管理面板：同时查看多个项目的改动、提交历史与分支图，支持获取、拉取、提交与暂存。",
-      "description": "多仓库源码管理面板：同时查看多个项目的改动、提交历史与分支图，支持获取、拉取、提交与暂存。",
+      "summary": "多仓库 Git 面板：改动总览、暂存提交、分支图与双栏差异。",
+      "description": "同时查看多个项目的改动、提交历史与分支图。按文件暂存，Ctrl+Enter 提交，拉取当前分支或任意远端分支；差异页提供左右全文对照、双列行号与可折叠未改区。只在你打开面板时执行 git 命令。",
       "author": "yebian",
       "license": "MIT",
       "repository": "https://github.com/bomu1121/gitpane",
-      "categories": [],
-      "keywords": [],
+      "categories": [
+        "开发工具"
+      ],
+      "keywords": [
+        "git",
+        "版本控制",
+        "提交",
+        "分支",
+        "差异",
+        "多仓库"
+      ],
       "latest": {
         "version": "0.2.0",
         "minAppVersion": "0.1.0",
@@ -68,13 +85,22 @@
     {
       "id": "groupferry.pane",
       "name": "群渡 GroupFerry",
-      "summary": "把值得留下的内容编排成一次稳妥的微信群转发：素材、编排、目标群、批次记录与拾图都在宿主里完成，真实微信操作交给独立执行端。",
-      "description": "把值得留下的内容编排成一次稳妥的微信群转发：素材、编排、目标群、批次记录与拾图都在宿主里完成，真实微信操作交给独立执行端。",
+      "summary": "把素材编排成一次稳妥的微信群转发，真实微信操作交给独立执行端。",
+      "description": "素材、编排、目标群、批次记录与拾图都在宿主完成；真实发送由独立执行端在微信窗口里完成，需要面板总开关和执行端 -ConfirmLive 双重确认。支持扫码登录、群列表同步、群头像与失败重试。",
       "author": "yebian",
       "license": "MIT",
       "repository": "https://github.com/bomu1121/groupferry",
-      "categories": [],
-      "keywords": [],
+      "categories": [
+        "自动化",
+        "效率"
+      ],
+      "keywords": [
+        "微信",
+        "群发",
+        "转发",
+        "自动发送",
+        "执行端"
+      ],
       "latest": {
         "version": "0.1.0",
         "minAppVersion": "0.1.0",
@@ -104,13 +130,22 @@
     {
       "id": "resourcepane.workbench",
       "name": "ResourcePane",
-      "summary": "资源与插件影响监控：采样文溯进程树、记录每次插件命令和面板会话，量化 CPU、内存与 IO 成本。",
-      "description": "资源与插件影响监控：采样文溯进程树、记录每次插件命令和面板会话，量化 CPU、内存与 IO 成本。",
+      "summary": "资源与插件影响监控：量化 CPU、内存与 IO 成本。",
+      "description": "采样文溯进程树，记录每次插件命令和面板会话，把冷启动、宿主 RPC、渲染 CPU、IO 与内存拆开看。提供 120 点历史曲线、逐进程明细和空 Worker 基线。",
       "author": "yebian",
       "license": "MIT",
       "repository": "https://github.com/bomu1121/resourcepane",
-      "categories": [],
-      "keywords": [],
+      "categories": [
+        "开发工具",
+        "性能"
+      ],
+      "keywords": [
+        "资源监控",
+        "内存",
+        "CPU",
+        "性能",
+        "进程"
+      ],
       "latest": {
         "version": "0.2.0",
         "minAppVersion": "0.1.0",
@@ -137,13 +172,22 @@
     {
       "id": "weekpane.workbench",
       "name": "WeekPane",
-      "summary": "把本地项目所有分支在指定时间窗内的 Git 提交整理成可核对的周报：先审查证据，再用文溯当前模型生成。",
-      "description": "把本地项目所有分支在指定时间窗内的 Git 提交整理成可核对的周报：先审查证据，再用文溯当前模型生成。",
+      "summary": "把本地 Git 提交整理成可核对的周报，再用文溯当前模型生成。",
+      "description": "扫描本地项目所有分支在指定时间窗内的提交，生成前逐条审查或排除证据；生成时显示阶段进度并支持取消。周报保存在本机，可回看最近 20 份与手改稿。API Key 不交给插件。",
       "author": "yebian",
       "license": "MIT",
       "repository": "https://github.com/bomu1121/weekpane",
-      "categories": [],
-      "keywords": [],
+      "categories": [
+        "生产力",
+        "AI"
+      ],
+      "keywords": [
+        "周报",
+        "git",
+        "提交",
+        "总结",
+        "模型"
+      ],
       "latest": {
         "version": "0.2.1",
         "minAppVersion": "0.1.0",
