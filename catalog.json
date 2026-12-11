@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T15:21:09.461Z",
+  "generatedAt": "2026-12-11T15:03:38.682Z",
   "plugins": [
     {
       "id": "commonpages.workbench",
@@ -21,12 +21,12 @@
         "常用网站"
       ],
       "latest": {
-        "version": "0.4.0",
+        "version": "0.4.1",
         "minAppVersion": "0.1.0",
-        "zip": "https://github.com/bomu1121/commonpages/releases/download/v0.4.0/commonpages.workbench-0.4.0.zip",
-        "sha256": "222f5acdb85f7364f17562a96793b563218c7e5da1667174b0605b16d9923715",
-        "size": 18563,
-        "publishedAt": "2026-12-09T15:20:04Z",
+        "zip": "https://github.com/bomu1121/commonpages/releases/download/v0.4.1/commonpages.workbench-0.4.1.zip",
+        "sha256": "d0d26002655c4c4a31c9e6018eab69ba6c0c45121dc6be9f37ac4415288ffb12",
+        "size": 19768,
+        "publishedAt": "2026-12-11T15:03:38Z",
         "permissions": [
           "browser:open",
           "storage:readwrite",
@@ -37,7 +37,7 @@
         "screenshots": [],
         "signature": {
           "keyId": "wensu-plugins-2027",
-          "value": "gw6aUr7BJNIRBopNVPrewxf+sXinnIxifQCwbg662NgYUG5+hNzEE5jqFOteNGoVP4bXRVACA+jSGKOIEMXsDg=="
+          "value": "Aw2/59KYGYZCA3oOLBzJ7lf0phY3+08V3DQyTrQm29Wj3P5bSFgperhynkTBPPL69Esq6ckUOdrpz+9TAa2EAQ=="
         }
       }
     },
@@ -61,12 +61,12 @@
         "多仓库"
       ],
       "latest": {
-        "version": "0.2.0",
+        "version": "0.2.1",
         "minAppVersion": "0.1.0",
-        "zip": "https://github.com/bomu1121/gitpane/releases/download/v0.2.0/gitpane.workbench-0.2.0.zip",
-        "sha256": "390e589fd0b50136a853c02639b085c8075034f0b2ee618703aa2c001a8ebcc2",
-        "size": 1696869,
-        "publishedAt": "2026-12-08T11:07:58Z",
+        "zip": "https://github.com/bomu1121/gitpane/releases/download/v0.2.1/gitpane.workbench-0.2.1.zip",
+        "sha256": "27446987241b545268e4cbc1a7cf331924f68c5941c6f33142eb235cfabd5919",
+        "size": 1699508,
+        "publishedAt": "2026-12-11T15:03:38Z",
         "permissions": [
           "git:read",
           "git:write"
@@ -78,8 +78,8 @@
         "changelog": "",
         "screenshots": [],
         "signature": {
-          "keyId": "wensu-plugins-2026",
-          "value": "gGNDFzlTkaBv2cUVQH1gYErVwPtAGlaX3MlrHnsLa8FC7f2/DXoxtTiGw0yON8CpLh4ybqfqUPp9ZWs7HPBlCA=="
+          "keyId": "wensu-plugins-2027",
+          "value": "j92DuNvo2asO5nZvCulYTbzLPBhnm6M/pZ3JTeLRYAy4v7HUNCdV0MSQyX0QqhOlwH6O5xZNAvBprlidR0BoDA=="
         }
       }
     },
@@ -103,12 +103,12 @@
         "执行端"
       ],
       "latest": {
-        "version": "0.3.0",
+        "version": "0.3.1",
         "minAppVersion": "0.1.0",
-        "zip": "https://github.com/bomu1121/groupferry/releases/download/v0.3.0/groupferry.pane-0.3.0.zip",
-        "sha256": "52671a1f1f41fecc3ce5fae23021ebfae522eccc215668f6221a3147676cb363",
-        "size": 137945,
-        "publishedAt": "2026-12-09T15:20:12Z",
+        "zip": "https://github.com/bomu1121/groupferry/releases/download/v0.3.1/groupferry.pane-0.3.1.zip",
+        "sha256": "7680eacbe9229c36eca1dc02d2cd2a070092ec2b93e01f1f76a5ef793ee76ec0",
+        "size": 136319,
+        "publishedAt": "2026-12-11T15:03:38Z",
         "permissions": [
           "groupferry:read",
           "groupferry:write",
@@ -124,7 +124,7 @@
         "screenshots": [],
         "signature": {
           "keyId": "wensu-plugins-2027",
-          "value": "Ki/FonYaRLC4zYJkunYBEKB5/KxiDQUt90OiGZD1rxCFeUIhY4+Oe7+gtcPcCvngJ5lF2NfUI1W7SgksWYjMAQ=="
+          "value": "UyEF3YkslhARmX6jzho20TL9E3INkAS3dUoCkRxYIrTWplaCLCa8v882LDDDkj6G4WlH2UPyWqSEaF9ubL9PAQ=="
         }
       }
     },
@@ -148,12 +148,12 @@
         "进程"
       ],
       "latest": {
-        "version": "0.2.0",
+        "version": "0.3.0",
         "minAppVersion": "0.1.0",
-        "zip": "https://github.com/bomu1121/resourcepane/releases/download/v0.2.0/resourcepane.workbench-0.2.0.zip",
-        "sha256": "9ab318fdfe42d8f3eafa8fa0f485be2d8c93a81c77e7d1b611b067dbff96259c",
-        "size": 21212,
-        "publishedAt": "2026-12-08T10:37:10Z",
+        "zip": "https://github.com/bomu1121/resourcepane/releases/download/v0.3.0/resourcepane.workbench-0.3.0.zip",
+        "sha256": "065a8288c6e7795dc7e8c9ac741c17351803e7406297ce5f22287566dd0b5f4d",
+        "size": 30797,
+        "publishedAt": "2026-12-11T15:03:38Z",
         "permissions": [
           "resources:read",
           "resources:write"
@@ -165,8 +165,8 @@
         "changelog": "",
         "screenshots": [],
         "signature": {
-          "keyId": "wensu-plugins-2026",
-          "value": "0CleLWg8+nLSubiiJLHcL1j7crh3lVSisnCvf74+iSVF5F7wSq5V1W07uofKh0vWVHf9Z3n+Q/oY5IpjbSZMAw=="
+          "keyId": "wensu-plugins-2027",
+          "value": "mNk/keI8M5Py5IUaCgr/eZyoK9gmw9ZWUa8BnIBZaBVQsUZ6c00P2ZLAa87sex9ywENdUgeK6oWrM/ZHVGQ0AQ=="
         }
       }
     },
@@ -190,25 +190,27 @@
         "模型"
       ],
       "latest": {
-        "version": "0.2.1",
+        "version": "0.3.2",
         "minAppVersion": "0.1.0",
-        "zip": "https://github.com/bomu1121/weekpane/releases/download/v0.2.1/weekpane.workbench-0.2.1.zip",
-        "sha256": "1d547037956327da81fd1b35bfa2e7fb416d59b2bd678e485a168c3d91681f9c",
-        "size": 1632637,
-        "publishedAt": "2026-12-09T01:38:52Z",
+        "zip": "https://github.com/bomu1121/weekpane/releases/download/v0.3.2/weekpane.workbench-0.3.2.zip",
+        "sha256": "19dd9638d33e20ff09b9bc6d2d76c618b1f6d7f30f1a58e7ea671a7b0c9c84be",
+        "size": 1640129,
+        "publishedAt": "2026-12-11T15:03:38Z",
         "permissions": [
           "git:read",
-          "ai:use"
+          "ai:use",
+          "notes:write:week"
         ],
         "capabilities": [
           "week.read",
-          "week.ai"
+          "week.ai",
+          "week.archive"
         ],
         "changelog": "",
         "screenshots": [],
         "signature": {
-          "keyId": "wensu-plugins-2026",
-          "value": "56FLiZ6X9ACeQsuxhqYW0T27PFxs5luVGIeXOQswHiTCM/xFdiJFXmV0W1YZwceTm2gR1cnkrrkzZ9hsdLPyDg=="
+          "keyId": "wensu-plugins-2027",
+          "value": "YImvNn7lCg6DS8eP+3TmqvJHF7nT+lPhIK0w4GTEsQzNnnxp/5+u0kvVEJlp3lSlKZc8JMG1Sb1Q2Jv4MPClBA=="
         }
       }
     }

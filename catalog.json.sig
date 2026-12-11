@@ -1,4 +1,4 @@
 {
   "keyId": "wensu-plugins-2027",
-  "value": "oUCnievJ+zPeFc5Lyo9FTh1ApJIyl2kxlpxtfvX/dcdbWCWAw+w8FQaqozukyeo6oBkY+cKVSwdCSMFWD4H0CQ=="
+  "value": "ZNwbdwMaH9UQ23UBJfHUM17eo+kSBQ1hKVPQWIBst7fZZ+8N2JPjlkrcGXz3zVS1ON3oGcVDvuMW/130evI7Bw=="
 }
